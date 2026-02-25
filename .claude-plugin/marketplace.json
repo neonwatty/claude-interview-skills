@@ -1,0 +1,14 @@
+{
+  "name": "claude-interview-skills",
+  "owner": {
+    "name": "neonwatty"
+  },
+  "plugins": [
+    {
+      "name": "claude-interview-skills",
+      "source": "./",
+      "description": "Structured interview and brainstorming skills for feature planning, bug diagnosis, and technical exploration",
+      "version": "1.0.0"
+    }
+  ]
+}

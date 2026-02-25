@@ -1,0 +1,9 @@
+{
+  "name": "claude-interview-skills",
+  "description": "Claude Code skills for structured interviews and brainstorming — feature planning, bug diagnosis, and technical exploration",
+  "version": "1.0.0",
+  "author": {
+    "name": "neonwatty"
+  },
+  "repository": "https://github.com/neonwatty/claude-interview-skills"
+}
